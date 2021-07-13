@@ -1,6 +1,6 @@
 1. Datasource doesn't work in grafana 8. What do I now ? 
 
-- Currently version 8 is not supported in Grafana and we are working to get there as soon as possible. 
+> - Currently version 8 is not supported in Grafana and we are working to get there as soon as possible. 
 
 2. My data source doesn't work. 
 
