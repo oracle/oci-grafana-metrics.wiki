@@ -13,6 +13,6 @@
 > Failure to get the metrics means, the oci-cli is not configured right
 
 
-3. I am running a OCI instance. Do I need to install oci-cli ? 
+3. I am running an OCI instance. Do I need to install oci-cli ? 
 > Nope, oci-cli comes pre-installed.
 
