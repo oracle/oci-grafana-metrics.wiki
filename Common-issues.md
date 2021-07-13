@@ -5,7 +5,7 @@
 2. My data source doesn't work. 
 
 - Check the version of grafana installed. 
-- Do `grafana-server -v`  in cli and check if the version is not 8.
+- Do `grafana-server -v`  in terminal and check if the version is not 8.
 - Please check if you are able to get metrics via oci-cli 
 
 ```oci monitoring metric-data summarize-metrics-data --namespace oci_oke --compartment-id <TODO : compartmentOCID> --query-text='(NodeState[5m]{clusterId="<CLUSTER_ID>"}.rate() )```
