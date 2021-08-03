@@ -6,7 +6,7 @@
 | Grafana version | 7.x | >= 8 |
 |signed | no |no|
 | go package manager | toml | go.mod|
-| go dependencies install | go dep ensure | go mod vendor |
+| go dependencies install cmd | go dep ensure | go mod vendor |
 | Working go version |?| >= 1.16.x|
 | front-end now| angular js | angular js |
 | issues| none | the namespaces response - metric request returns empty  from the api (may be an issue after backend changes)|
