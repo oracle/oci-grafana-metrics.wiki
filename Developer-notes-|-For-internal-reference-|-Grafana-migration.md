@@ -1,4 +1,4 @@
-|topic|[master](https://github.com/oracle/oci-grafana-metrics/tree/master/) | [am/fix-front-end](https://github.com/oracle/oci-grafana-metrics/tree/am/fix-front-end)|
+|Topic|[master](https://github.com/oracle/oci-grafana-metrics/tree/master/) | [am/fix-front-end](https://github.com/oracle/oci-grafana-metrics/tree/am/fix-front-end)|
 | --- | ----------- |---|
 |Fully functional | Yes |No|
 |Datsource test works| Yes| Yes|
