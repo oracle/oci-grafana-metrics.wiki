@@ -4,4 +4,5 @@
 | Grafana version | 7.x | > 8 |
 | go package manager | toml | go.mod|
 | go dependencies install | go dep ensure | go mod vendor |
+| Working go version |?| >= 1.16.x|
 
