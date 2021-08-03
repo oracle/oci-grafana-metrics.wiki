@@ -4,8 +4,13 @@
 |Datsource test works| Yes| Yes|
 |Should build work | Yes| Yes |
 | Grafana version | 7.x | >= 8 |
+|signed | no |no|
 | go package manager | toml | go.mod|
 | go dependencies install | go dep ensure | go mod vendor |
 | Working go version |?| >= 1.16.x|
+| front-end now| angular js | angular js |
+| issues| none | the namespaces response is empty  from the api (may be an issue after backend changes)|
+| front-end expectation after migration(later) | angular js |  react tsx |
+|backend changes | Not required and N/A | Done by Grafana |
 
 
