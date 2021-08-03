@@ -9,7 +9,7 @@
 | go dependencies install | go dep ensure | go mod vendor |
 | Working go version |?| >= 1.16.x|
 | front-end now| angular js | angular js |
-| issues| none | the namespaces response is empty  from the api (may be an issue after backend changes)|
+| issues| none | the namespaces response - metric request returns empty  from the api (may be an issue after backend changes)|
 | front-end expectation after migration(later) | angular js |  react tsx |
 |backend changes | Not required and N/A | Done by Grafana |
 
