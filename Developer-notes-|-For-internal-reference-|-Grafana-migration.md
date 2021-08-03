@@ -11,6 +11,6 @@
 | front-end now| angular js | angular js |
 | issues| none | the namespaces response - metric request returns empty  from the api (may be an issue after backend changes)|
 | front-end expectation after migration(later) | angular js |  react tsx |
-|backend changes | Not required and N/A | Done by Grafana |
+|backend changes | Not required and N/A | Done by Grafana and issues being fixed by @athulmurali |
 
 
